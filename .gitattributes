@@ -1,0 +1,8 @@
+# 二进制文件使用 LFS 或标记为二进制
+*.dll binary
+*.exe binary
+*.lib binary
+*.pdb binary
+
+# 确保换行符一致
+* text=auto

@@ -1,0 +1,20 @@
+# 忽略所有文件
+*
+
+# 只保留编译产物
+!build_x64/
+build_x64/*
+!build_x64/Release/
+build_x64/Release/*
+!build_x64/Release/*.dpx64
+
+!build_x32/
+build_x32/*
+!build_x32/Release/
+build_x32/Release/*
+!build_x32/Release/*.dpx32
+
+# 保留配置文件
+!.gitignore
+!.gitattributes
+!README.md
