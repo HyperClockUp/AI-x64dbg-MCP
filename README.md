@@ -34,9 +34,9 @@ x64dbg plugin that provides MCP (Model Context Protocol) interface for AI assist
 ### Installation
 
 1. Download from [Releases](https://github.com/HyperClockUp/AI-x64dbg-MCP/releases)
-2. Rename and copy the plugins:
-   - `x64dbg_mcp.dpx64` → rename to `x64dbg_mcp.dp64` → copy to `x64dbg/x64/plugins/`
-   - `x32dbg_mcp.dpx32` → rename to `x32dbg_mcp.dp32` → copy to `x64dbg/x32/plugins/`
+2. Copy the plugins to x64dbg plugins folder:
+   - `x64dbg_mcp.dp64` → `x64dbg/x64/plugins/`
+   - `x32dbg_mcp.dp32` → `x64dbg/x32/plugins/`
 3. Restart x64dbg
 
 ### Usage
@@ -135,9 +135,9 @@ When multiple x64dbg instances are running:
 ### 安装方法
 
 1. 从 [Releases](https://github.com/HyperClockUp/AI-x64dbg-MCP/releases) 下载插件
-2. 重命名并复制插件文件：
-   - `x64dbg_mcp.dpx64` → 重命名为 `x64dbg_mcp.dp64` → 复制到 `x64dbg/x64/plugins/`
-   - `x32dbg_mcp.dpx32` → 重命名为 `x32dbg_mcp.dp32` → 复制到 `x64dbg/x32/plugins/`
+2. 复制插件文件到 x64dbg 插件目录：
+   - `x64dbg_mcp.dp64` → `x64dbg/x64/plugins/`
+   - `x32dbg_mcp.dp32` → `x64dbg/x32/plugins/`
 3. 重启 x64dbg
 
 ### 使用方法
